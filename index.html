@@ -1,0 +1,368 @@
+<!DOCTYPE html>
+<html lang="zh-CN" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CyberCut - AI Vlog 智能剪辑提案</title>
+    <!-- 引入Tailwind CSS --><script src="https://cdn.tailwindcss.com"></script>
+    <!-- 引入Inter字体 --><link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;900&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            -webkit-font-smoothing: antialiased;
+            -moz-osx-font-smoothing: grayscale;
+        }
+        .gradient-text {
+            @apply bg-gradient-to-r from-cyan-400 to-blue-500 bg-clip-text text-transparent;
+        }
+    </style>
+</head>
+<body class="bg-gray-900 text-gray-200">
+
+    <!-- 导航栏 --><header class="sticky top-0 z-50 w-full border-b border-gray-700/50 bg-gray-900/80 backdrop-blur-md">
+        <nav class="container mx-auto flex max-w-6xl items-center justify-between px-6 py-4">
+            <a href="#" class="text-2xl font-bold">
+                <span class="gradient-text">CyberCut</span>
+            </a>
+            <div class="hidden space-x-6 md:flex">
+                <a href="#solution" class="text-gray-300 hover:text-cyan-400">产品方案</a>
+                <a href="#prototype" class="text-gray-300 hover:text-cyan-400">产品原型</a>
+                <a href="#architecture" class="text-gray-300 hover:text-cyan-400">核心技术</a>
+                <a href="#business" class="text-gray-300 hover:text-cyan-400">商业价值</a>
+                <a href="#team" class="text-gray-300 hover:text-cyan-400">团队介绍</a>
+            </div>
+        </nav>
+    </header>
+
+    <!-- 主体内容 --><main>
+
+        <!-- Hero Section --><section class="relative h-[80vh] min-h-[600px] w-full overflow-hidden bg-gradient-to-b from-gray-900 to-gray-800">
+            <div class="container mx-auto flex h-full max-w-6xl flex-col items-center justify-center px-6 text-center">
+                <h1 class="text-5xl font-extrabold tracking-tight md:text-7xl">
+                    <span class="gradient-text">CyberCut</span>
+                </h1>
+                <p class="mt-6 text-2xl font-semibold text-gray-200 md:text-4xl">
+                    CyberCut在手，vlog说剪就有！
+                </p>
+                <p class="mt-8 max-w-2xl text-lg text-gray-400">
+                    下一代AIGC视频创作工具。只需一句话，将您的Vlog素材自动剪辑为专业成片。
+                </p>
+                <a href="#solution" class="mt-10 rounded-full bg-cyan-500 px-8 py-3 text-lg font-bold text-white shadow-lg transition-transform hover:scale-105 hover:bg-cyan-400">
+                    了解我们的方案
+                </a>
+            </div>
+            <!-- 背景光效 --><div class="absolute -top-1/4 left-1/4 h-1/2 w-1/2 -translate-x-1/2 rounded-full bg-cyan-500/10 blur-[150px]"></div>
+            <div class="absolute -bottom-1/4 right-1/4 h-1/2 w-1/2 translate-x-1/2 rounded-full bg-blue-500/10 blur-[150px]"></div>
+        </section>
+
+        <!-- 痛点分析 --><section id="problem" class="bg-gray-800 py-20 md:py-32">
+            <div class="container mx-auto max-w-6xl px-6">
+                <div class="text-center">
+                    <h2 class="text-base font-semibold uppercase tracking-wider text-cyan-400">The Problem</h2>
+                    <p class="mt-2 text-3xl font-extrabold text-white sm:text-4xl">
+                        Vlog创作的三座大山
+                    </p>
+                </div>
+                <div class="mt-16 grid grid-cols-1 gap-10 md:grid-cols-3">
+                    <!-- 痛点1: 时间 --><div class="rounded-xl bg-gray-900 p-8 shadow-xl">
+                        <svg class="h-10 w-10 text-cyan-400" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M12 6v6h4.5m4.5 0a9 9 0 1 1-18 0 9 9 0 0 1 18 0Z" /></svg>
+                        <h3 class="mt-6 text-2xl font-bold text-white">时间高墙</h3>
+                        <p class="mt-4 text-gray-400">Vlog素材动辄数小时，UP主80%的精力消耗在筛选素材和粗剪上，导致"更新疲惫"。</p>
+                    </div>
+                    <!-- 痛点2: 技能 --><div class="rounded-xl bg-gray-900 p-8 shadow-xl">
+                        <svg class="h-10 w-10 text-cyan-400" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="m9 9 3-3m0 0 3 3m-3-3v12m0-12H6.75A2.25 2.25 0 0 0 4.5 9v10.5A2.25 2.25 0 0 0 6.75 21h10.5A2.25 2.25 0 0 0 19.5 19.5V9A2.25 2.25 0 0 0 17.25 6.75H15M9 9l3 3m-3-3-3 3" /></svg>
+                        <h3 class="mt-6 text-2xl font-bold text-white">技能高墙</h3>
+                        <p class="mt-4 text-gray-400">专业的调色、音效设计、叙事节奏需要高昂学习成本，阻碍了99%有创意的普通人。</p>
+                    </div>
+                    <!-- 痛点3: 创意 --><div class="rounded-xl bg-gray-900 p-8 shadow-xl">
+                        <svg class="h-10 w-10 text-cyan-400" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M12 18v-5.25m0 0a6.01 6.01 0 0 0 0-11.25a6.01 6.01 0 0 0 0 11.25Zm0 0F10.5 12.75v5.25m1.5-5.25H15" /></svg>
+                        <h3 class="mt-6 text-2xl font-bold text-white">灵感枯竭</h3>
+                        <p class="mt-4 text-gray-400">竞品"一键成片"只是套模板，千篇一律。用户需要的是真正理解素材、讲述故事的AI。</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 解决方案 --><section id="solution" class="py-20 md:py-32">
+            <div class="container mx-auto max-w-6xl px-6">
+                <div class="text-center">
+                    <h2 class="text-base font-semibold uppercase tracking-wider text-cyan-400">Our Solution</h2>
+                    <p class="mt-2 text-3xl font-extrabold text-white sm:text-4xl">
+                        一句话，AI为你执导整支Vlog
+                    </p>
+                    <p class="mt-6 max-w-3xl mx-auto text-lg text-gray-400">
+                        CyberCut 采用先进的Multi-Agent（多智能体）架构，模拟一个专业的视频剪辑团队。从构思、粗剪、配乐到调色，AI Agent协同工作，一键交付高完成度的作品。
+                    </p>
+                </div>
+                <div class="mt-16 grid grid-cols-1 gap-10 md:grid-cols-2 lg:grid-cols-4">
+                    <!-- Agent 1 --><div class="rounded-xl bg-gray-800 p-6 text-center shadow-lg">
+                        <h3 class="text-xl font-bold text-white">叙事/粗剪 Agent</h3>
+                        <p class="mt-3 text-gray-400">V3.0 架构核心，首先介入，理解故事，完成视频轨粗剪。</p>
+                    </div>
+                    <!-- Agent 2 --><div class="rounded-xl bg-gray-800 p-6 text-center shadow-lg">
+                        <h3 class="text-xl font-bold text-white">并行处理 Agents</h3>
+                        <p class="mt-3 text-gray-400">音乐、字幕、调色、包装等Agent并行工作，效率最大化。</p>
+                    </div>
+                    <!-- Agent 3 --><div class="rounded-xl bg-gray-800 p-6 text-center shadow-lg">
+                        <h3 class="text-xl font-bold text-white">评审 Agent</h3>
+                        <p class="mt-3 text-gray-400">扮演"总导演"，融合结果，反思质量，发起迭代修正。</p>
+                    </div>
+                    <!-- Agent 4 --><div class="rounded-xl bg-gray-800 p-6 text-center shadow-lg">
+                        <h3 class="text-xl font-bold text-white">合成 Agent</h3>
+                        <p class="mt-3 text-gray-400">评审通过后，合成所有轨道，交付最终视频文件。</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 产品原型 --><section id="prototype" class="bg-gray-900 py-20 md:py-32">
+            <div class="container mx-auto max-w-6xl px-6">
+                <div class="text-center">
+                    <h2 class="text-base font-semibold uppercase tracking-wider text-cyan-400">How It Works</h2>
+                    <p class="mt-2 text-3xl font-extrabold text-white sm:text-4xl">
+                        直观易用的产品体验
+                    </p>
+                    <p class="mt-6 max-w-3xl mx-auto text-lg text-gray-400">
+                        我们设计的用户流程极致简约，从选择素材到获得成片只需简单几步。
+                    </p>
+                </div>
+                <!-- 原型图 --><div class="mt-16 grid grid-cols-2 gap-6 md:grid-cols-3 md:gap-8">
+                    <!-- Step 1 --><div class="rounded-xl bg-gray-800 p-4 shadow-xl">
+                        <img src="https://i0.hdslb.com/bfs/activity-plat/static/20251105/28d399f317b0bd9d68b6231beb4b3ee8/rgR13BjEld.png" alt="产品原型 - 首页回忆" class="w-full rounded-lg">
+                        <p class="mt-4 text-center font-semibold text-white">Step 1: 首页回忆</p>
+                    </div>
+                    <!-- Step 2 --><div class="rounded-xl bg-gray-800 p-4 shadow-xl">
+                        <img src="https://i0.hdslb.com/bfs/activity-plat/static/20251105/28d399f317b0bd9d68b6231beb4b3ee8/Rl6dR4I6c2.png" alt="产品原型 - 选择素材" class="w-full rounded-lg">
+                        <p class="mt-4 text-center font-semibold text-white">Step 2: 选择素材</p>
+                    </div>
+                    <!-- Step 3 --><div class="rounded-xl bg-gray-800 p-4 shadow-xl">
+                        <img src="https://i0.hdslb.com/bfs/activity-plat/static/20251105/28d399f317b0bd9d68b6231beb4b3ee8/QBkASKakxM.png" alt="产品原型 - 输入想法" class="w-full rounded-lg">
+                        <p class="mt-4 text-center font-semibold text-white">Step 3: 输入创作想法</p>
+                    </div>
+                    <!-- Step 4 --><div class="rounded-xl bg-gray-800 p-4 shadow-xl">
+                        <img src="https://i0.hdslb.com/bfs/activity-plat/static/20251105/28d399f317b0bd9d68b6231beb4b3ee8/kvqflMcfou.png" alt="产品原型 - AI处理中" class="w-full rounded-lg">
+                        <p class="mt-4 text-center font-semibold text-white">Step 4: AI智能处理中</p>
+                    </div>
+                    <!-- Step 5 --><div class="rounded-xl bg-gray-800 p-4 shadow-xl">
+                        <img src="https://i0.hdslb.com/bfs/activity-plat/static/20251105/28d399f317b0bd9d68b6231beb4b3ee8/MffbpSoTT6.png" alt="产品原型 - 查看生成历史" class="w-full rounded-lg">
+                        <p class="mt-4 text-center font-semibold text-white">Step 5: 查看生成历史</p>
+                    </div>
+                    <!-- Step 6 --><div class="rounded-xl bg-gray-800 p-4 shadow-xl">
+                        <img src="https://i0.hdslb.com/bfs/activity-plat/static/20251105/28d399f317b0bd9d68b6231beb4b3ee8/fOUQEHp3Aq.png" alt="产品原型 - 预览播放" class="w-full rounded-lg">
+                        <p class="mt-4 text-center font-semibold text-white">Step 6: 预览与分享</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 架构演进 --><section id="architecture" class="bg-gray-800 py-20 md:py-32">
+            <div class="container mx-auto max-w-6xl px-6">
+                <div class="text-center">
+                    <h2 class="text-base font-semibold uppercase tracking-wider text-cyan-400">Core Technology</h2>
+                    <p class="mt-2 text-3xl font-extrabold text-white sm:text-4xl">
+                        架构演进：从串行到并行
+                    </p>
+                    <p class="mt-6 max-w-3xl mx-auto text-lg text-gray-400">
+                        我们的方案经历了3个版本迭代，最终实现了高效、智能、可扩展的V3.0架构。
+                    </p>
+                </div>
+                <div class="mt-16 grid grid-cols-1 gap-10 lg:grid-cols-3">
+                    <!-- V1 --><div class="flex flex-col rounded-xl bg-gray-900 p-6 shadow-xl">
+                        <h3 class="text-2xl font-bold text-white">V1.0: 团队模拟</h3>
+                        <p class="mt-3 text-gray-400">灵感来源。模拟真人工作室，但Agent间任意通讯，复杂度不可控。</p>
+                        <img src="https://i0.hdslb.com/bfs/activity-plat/static/20251105/28d399f317b0bd9d68b6231beb4b3ee8/hVeHW0wxjM.png" alt="V1 架构图" class="mt-6 flex-1 rounded-lg object-contain">
+                    </div>
+                    <!-- V2 --><div class="flex flex-col rounded-xl bg-gray-900 p-6 shadow-xl">
+                        <h3 class="text-2xl font-bold text-white">V2.0: 主管模型</h3>
+                        <p class="mt-3 text-gray-400">Supervisor统一分发任务。结构清晰，但Agent串行执行，效率低下。</p>
+                        <img src="https://i0.hdslb.com/bfs/activity-plat/static/20251105/28d399f317b0bd9d68b6231beb4b3ee8/J73jsX8Dkk.png" alt="V2 架构图" class="mt-6 flex-1 rounded-lg object-contain">
+                    </div>
+                    <!-- V3 --><div class="flex flex-col rounded-xl bg-cyan-900/50 p-6 shadow-2xl ring-2 ring-cyan-400">
+                        <h3 class="text-2xl font-bold text-cyan-300">V3.0: 混合模型 (最终方案)</h3>
+                        <p class="mt-3 text-gray-300">叙事Agent先定粗剪，其他Agent并行处理，最后Review Agent质控。完美兼顾效率与质量。</p>
+                        <img src="https://i0.hdslb.com/bfs/activity-plat/static/20251105/28d399f317b0bd9d68b6231beb4b3ee8/x4AUMYAoez.png" alt="V3 架构图" class="mt-6 flex-1 rounded-lg object-contain">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 竞争优势 --><section id="advantage" class="py-20 md:py-32">
+            <div class="container mx-auto max-w-6xl px-6">
+                <div class="text-center">
+                    <h2 class="text-base font-semibold uppercase tracking-wider text-cyan-400">Competitive Advantage</h2>
+                    <p class="mt-2 text-3xl font-extrabold text-white sm:text-4xl">
+                        代际领先：叙事智能 vs 模板套用
+                    </p>
+                    <p class="mt-6 max-w-3xl mx-auto text-lg text-gray-400">
+                        放眼全球，竞品"一键成片"仍是模板逻辑，我们是唯一以"叙事理解"为核心的产品。
+                    </p>
+                </div>
+                <div class="mt-16 overflow-hidden rounded-xl bg-gray-800 shadow-xl">
+                    <table class="min-w-full divide-y divide-gray-700">
+                        <thead class="bg-gray-700/50">
+                            <tr>
+                                <th class="px-6 py-4 text-left text-lg font-semibold text-white">对比维度</th>
+                                <th class="px-6 py-4 text-left text-lg font-semibold text-white">竞品 (如 剪映 / 剪小映)</th>
+                                <th class="px-6 py-4 text-left text-lg font-semibold text-cyan-300">CyberCut (本项目)</th>
+                            </tr>
+                        </thead>
+                        <tbody class="divide-y divide-gray-700">
+                            <tr class="hover:bg-gray-700/30">
+                                <td class="px-6 py-5 font-medium text-white">核心逻辑</td>
+                                <td class="px-6 py-5 text-gray-400">模板驱动</td>
+                                <td class="px-6 py-5 font-semibold text-cyan-400">叙事驱动 (Narrative-Driven)</td>
+                            </tr>
+                            <tr class="hover:bg-gray-700/30">
+                                <td class="px-6 py-5 font-medium text-white">产品形态</td>
+                                <td class="px-6 py-5 text-gray-400">机械地将素材塞入预设卡点和滤镜。</td>
+                                <td class="px-6 py-5 font-semibold text-cyan-400">AI理解素材，构建故事线，进行创造性剪辑。</td>
+                            </tr>
+                            <tr class="hover:bg-gray-700/30">
+                                <td class="px-6 py-5 font-medium text-white">用户体验</td>
+                                <td class="px-6 py-5 text-gray-400">千篇一律，无法体现个人风格。</td>
+                                <td class="px-6 py-5 font-semibold text-cyan-400">智能生成独一无二的、富含故事性的Vlog。</td>
+                            </tr>
+                            <tr class="hover:bg-gray-700/30">
+                                <td class="px-6 py-5 font-medium text-white">技术壁垒</td>
+                                <td class="px-6 py-5 text-gray-400">低。核心是模板库和基础功能。</td>
+                                <td class="px-6 py-5 font-semibold text-cyan-400">高。Multi-Agent协同、叙事理解、审美反思。</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </section>
+
+        <!-- 商业模式 --><section id="business" class="bg-gray-900 py-20 md:py-32">
+            <div class="container mx-auto max-w-6xl px-6">
+                <div class="text-center">
+                    <h2 class="text-base font-semibold uppercase tracking-wider text-cyan-400">Business Model</h2>
+                    <p class="mt-2 text-3xl font-extrabold text-white sm:text-4xl">
+                        为AIGC而生：灵活的"算力积分"制
+                    </p>
+                    <p class="mt-6 max-w-3xl mx-auto text-lg text-gray-400">
+                        我们不采用传统SaaS的"无限使用"月费，而是设计一套与AI算力成本强绑定的"Credits积分"系统，对用户和企业都公平透明。
+                    </p>
+                </div>
+                
+                <div class="mt-16 grid grid-cols-1 gap-10 lg:grid-cols-3">
+                    <!-- 免费版 --><div class="flex flex-col rounded-xl border border-gray-700 bg-gray-800 p-8 shadow-xl">
+                        <h3 class="text-2xl font-bold text-white">免费版</h3>
+                        <p class="mt-4 text-gray-400">获客与体验，注册即送一次性积分。</p>
+                        <div class="mt-8 text-4xl font-extrabold text-white">
+                            <span class="gradient-text">0</span>
+                            <span class="text-base font-medium text-gray-400">元</span>
+                        </div>
+                        <ul class="mt-8 space-y-4 text-gray-300">
+                            <li class="flex items-center"><svg class="h-5 w-5 flex-shrink-0 text-cyan-400" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M10 18a8 8 0 1 0 0-16 8 8 0 0 0 0 16Zm3.707-9.293a1 1 0 0 0-1.414-1.414L9 10.586 7.707 9.293a1 1 0 0 0-1.414 1.414l2 2a1 1 0 0 0 1.414 0l4-4Z" clip-rule="evenodd" /></svg>
+                                <span class="ml-3">一次性 500 算力积分</span>
+                            </li>
+                            <li class="flex items-center"><svg class="h-5 w-5 flex-shrink-0 text-cyan-400" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M10 18a8 8 0 1 0 0-16 8 8 0 0 0 0 16Zm3.707-9.293a1 1 0 0 0-1.414-1.414L9 10.586 7.707 9.293a1 1 0 0 0-1.414 1.414l2 2a1 1 0 0 0 1.414 0l4-4Z" clip-rule="evenodd" /></svg>
+                                <span class="ml-3">720p 导出</span>
+                            </li>
+                            <li class="flex items-center"><svg class="h-5 w-5 flex-shrink-0 text-cyan-400" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M10 18a8 8 0 1 0 0-16 8 8 0 0 0 0 16Zm3.707-9.293a1 1 0 0 0-1.414-1.414L9 10.586 7.707 9.293a1 1 0 0 0-1.414 1.414l2 2a1 1 0 0 0 1.414 0l4-4Z" clip-rule="evenodd" /></svg>
+                                <span class="ml-3">基础Agent能力</span>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <!-- Pro版 (Featured) --><div class="relative flex flex-col rounded-xl border-2 border-cyan-400 bg-gray-900 p-8 shadow-2xl">
+                        <span class="absolute -top-3 rounded-full bg-cyan-400 px-4 py-1 text-sm font-semibold text-gray-900">最受欢迎</span>
+                        <h3 class="text-2xl font-bold text-cyan-300">Pro 订阅版</h3>
+                        <p class="mt-4 text-gray-400">为高频创作者设计，锁定高价值用户。</p>
+                        <div class="mt-8 text-4xl font-extrabold text-white">
+                            <span class="gradient-text">68</span>
+                            <span class="text-base font-medium text-gray-400">元 / 月</span>
+                        </div>
+                        <ul class="mt-8 space-y-4 text-gray-300">
+                            <li class="flex items-center"><svg class="h-5 w-5 flex-shrink-0 text-cyan-400" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M10 18a8 8 0 1 0 0-16 8 8 0 0 0 0 16Zm3.707-9.293a1 1 0 0 0-1.414-1.414L9 10.586 7.707 9.293a1 1 0 0 0-1.414 1.414l2 2a1 1 0 0 0 1.414 0l4-4Z" clip-rule="evenodd" /></svg>
+                                <span class="ml-3">每月 10,000 算力积分</span>
+                            </li>
+                            <li class="flex items-center"><svg class="h-5 w-5 flex-shrink-0 text-cyan-400" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M10 18a8 8 0 1 0 0-16 8 8 0 0 0 0 16Zm3.707-9.293a1 1 0 0 0-1.414-1.414L9 10.586 7.707 9.293a1 1 0 0 0-1.414 1.414l2 2a1 1 0 0 0 1.414 0l4-4Z" clip-rule="evenodd" /></svg>
+                                <span class="ml-3">解锁所有高级Agent (调色/音色克隆)</span>
+                            </li>
+                            <li class="flex items-center"><svg class="h-5 w-5 flex-shrink-0 text-cyan-400" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M10 18a8 8 0 1 0 0-16 8 8 0 0 0 0 16Zm3.707-9.293a1 1 0 0 0-1.414-1.414L9 10.586 7.707 9.293a1 1 0 0 0-1.414 1.414l2 2a1 1 0 0 0 1.414 0l4-4Z" clip-rule="evenodd" /></svg>
+                                <span class="ml-3">4K / 8K 导出</span>
+                            </li>
+                            <li class="flex items-center"><svg class="h-5 w-5 flex-shrink-0 text-cyan-400" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M10 18a8 8 0 1 0 0-16 8 8 0 0 0 0 16Zm3.707-9.293a1 1 0 0 0-1.414-1.414L9 10.586 7.707 9.293a1 1 0 0 0-1.414 1.414l2 2a1 1 0 0 0 1.414 0l4-4Z" clip-rule="evenodd" /></svg>
+                                <span class="ml-3">云端优先处理通道</span>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <!-- 企业版 --><div class="flex flex-col rounded-xl border border-gray-700 bg-gray-800 p-8 shadow-xl">
+                        <h3 class="text-2xl font-bold text-white">企业版 / PaaS</h3>
+                        <p class="mt-4 text-gray-400">服务MCN、广告公司，或开放API。</p>
+                        <div class="mt-8 text-4xl font-extrabold text-white">
+                            <span class="gradient-text">定制</span>
+                        </div>
+                        <ul class="mt-8 space-y-4 text-gray-300">
+                            <li class="flex items-center"><svg class="h-5 w-5 flex-shrink-0 text-cyan-400" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M10 18a8 8 0 1 0 0-16 8 8 0 0 0 0 16Zm3.707-9.293a1 1 0 0 0-1.414-1.414L9 10.586 7.707 9.293a1 1 0 0 0-1.414 1.414l2 2a1 1 0 0 0 1.414 0l4-4Z" clip-rule="evenodd" /></svg>
+                                <span class="ml-3">团队共享海量积分池</span>
+                            </li>
+                            <li class="flex items-center"><svg class="h-5 w-5 flex-shrink-0 text-cyan-400" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M10 18a8 8 0 1 0 0-16 8 8 0 0 0 0 16Zm3.707-9.293a1 1 0 0 0-1.414-1.414L9 10.586 7.707 9.293a1 1 0 0 0-1.414 1.414l2 2a1 1 0 0 0 1.414 0l4-4Z" clip-rule="evenodd" /></svg>
+                                <span class="ml-3">Brand Kit 定制Agent</span>
+                            </li>
+                            <li class="flex items-center"><svg class="h-5 w-5 flex-shrink-0 text-cyan-400" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M10 18a8 8 0 1 0 0-16 8 8 0 0 0 0 16Zm3.707-9.293a1 1 0 0 0-1.414-1.414L9 10.586 7.707 9.293a1 1 0 0 0-1.414 1.414l2 2a1 1 0 0 0 1.414 0l4-4Z" clip-rule="evenodd" /></svg>
+                                <span class="ml-3">PaaS API 接口调用</span>
+                            </li>
+                            <li class="flex items-center"><svg class="h-5 w-5 flex-shrink-0 text-cyan-400" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M10 18a8 8 0 1 0 0-16 8 8 0 0 0 0 16Zm3.707-9.293a1 1 0 0 0-1.414-1.414L9 10.586 7.707 9.293a1 1 0 0 0-1.414 1.414l2 2a1 1 0 0 0 1.414 0l4-4Z" clip-rule="evenodd" /></svg>
+                                <span class="ml-3">私有化部署选项</span>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 团队介绍 --><section id="team" class="bg-gray-800 py-20 md:py-32">
+            <div class="container mx-auto max-w-6xl px-6">
+                <div class="text-center">
+                    <h2 class="text-base font-semibold uppercase tracking-wider text-cyan-400">Our Team</h2>
+                    <p class="mt-2 text-3xl font-extrabold text-white sm:text-4xl">
+                        实现创意的“梦之队”
+                    </p>
+                </div>
+                <div class="mt-16 grid grid-cols-2 gap-8 md:grid-cols-3 lg:grid-cols-5">
+                    <!-- 团队成员 --><div class="text-center">
+                        <div class="mx-auto h-24 w-24 rounded-full bg-gradient-to-br from-cyan-400 to-blue-500 p-1"><div class="h-full w-full rounded-full bg-gray-800 flex items-center justify-center text-2xl font-bold text-white">沐</div></div>
+                        <h3 class="mt-4 text-xl font-bold text-white">沐泊 / 浔漪</h3>
+                        <p class="mt-1 text-cyan-400">剪辑编导, Multi-Agent 架构设计, 打杂</p>
+                    </div>
+                    <div class="text-center">
+                        <div class="mx-auto h-24 w-24 rounded-full bg-gradient-to-br from-cyan-400 to-blue-500 p-1"><div class="h-full w-full rounded-full bg-gray-800 flex items-center justify-center text-2xl font-bold text-white">柚</div></div>
+                        <h3 class="mt-4 text-xl font-bold text-white">柚丸 / dfate</h3>
+                        <p class="mt-1 text-cyan-400">音乐 / 音效总监</p>
+                    </div>
+                    <div class="text-center">
+                        <div class="mx-auto h-24 w-24 rounded-full bg-gradient-to-br from-cyan-400 to-blue-500 p-1"><div class="h-full w-full rounded-full bg-gray-800 flex items-center justify-center text-2xl font-bold text-white">洛</div></div>
+                        <h3 class="mt-4 text-xl font-bold text-white">洛查查 / 秋意浓</h3>
+                        <p class="mt-1 text-cyan-400">文字设计总监</p>
+                    </div>
+                    <div class="text-center">
+                        <div class="mx-auto h-24 w-24 rounded-full bg-gradient-to-br from-cyan-400 to-blue-500 p-1"><div class="h-full w-full rounded-full bg-gray-800 flex items-center justify-content-center text-2xl font-bold text-white">小</div></div>
+                        <h3 class="mt-4 text-xl font-bold text-white">小斋</h3>
+                        <p class="mt-1 text-cyan-400">包装 / 动画 / 调色总监</p>
+                    </div>
+                    <div class="text-center col-span-2 md:col-span-1 lg:col-auto">
+                        <div class="mx-auto h-24 w-24 rounded-full bg-gradient-to-br from-red-500 to-orange-400 p-1"><div class="h-full w-full rounded-full bg-gray-800 flex items-center justify-center text-2xl font-bold text-white">C</div></div>
+                        <h3 class="mt-4 text-xl font-bold text-white">claude code</h3>
+                        <p class="mt-1 text-red-400">写后端, 写前端, 写prompt, 写所有...</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer --><footer class="border-t border-gray-700 bg-gray-900">
+        <div class="container mx-auto max-w-6xl px-6 py-12 text-center">
+            <p class="text-2xl font-bold gradient-text">CyberCut</p>
+            <p class="mt-4 text-gray-400">© 2025 CyberCut Team. All rights reserved.</p>
+        </div>
+    </footer>
+
+</body>
+</html>
